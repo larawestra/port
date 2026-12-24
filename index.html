@@ -197,7 +197,12 @@
 
   /* ---- footer ---- */
   footer{border-top:1px solid var(--line);padding:38px 0;position:relative;z-index:1}
-  .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
+  .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;align-items:flex-start}
+  .foot-id,.foot-side{display:flex;flex-direction:column;gap:10px}
+  .foot-side{align-items:flex-start}
+  .legal-id{font-size:.8rem;line-height:1.6;color:var(--slate)}
+  .legal-id a,.legal-links a{color:var(--bone-dim);transition:color .25s}
+  .legal-id a:hover,.legal-links a:hover{color:var(--signal-text)}
 
   /* ---- reveal on scroll ---- */
   .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
@@ -520,8 +525,14 @@
 
 <footer>
   <div class="wrap foot">
-    <span class="mono">© 2026 Westra Global Advisory · Lara Isabella Westra</span>
-    <span class="mono">Oxford · 51.7520°N, 1.2577°W</span>
+    <div class="foot-id">
+      <span class="mono">© 2026 Westra Global Advisory · Lara Isabella Westra</span>
+      <span class="legal-id">Westra Global Advisory is a trading name of Lara Isabella Westra, self-employed consultant, Oxford, United Kingdom.<br><a href="mailto:westraglobaladvisory@gmail.com">westraglobaladvisory@gmail.com</a></span>
+    </div>
+    <div class="foot-side">
+      <span class="mono">Oxford · 51.7520°N, 1.2577°W</span>
+      <div class="legal-links mono"><a href="privacy.html">Privacy notice</a> · <a href="cookies.html">Cookie notice</a> · <a href="terms.html">Terms of use</a> · <a href="disclaimer.html">Disclaimer</a></div>
+    </div>
   </div>
 </footer>
 
